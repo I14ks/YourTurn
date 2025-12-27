@@ -1,0 +1,10 @@
+
+Flask
+flask-sqlalchemy
+psycopg2-binary
+flask-restx
+flask-jwt-extended
+flask-bcrypt
+flask-mail
+python-dotenv
+email-validator

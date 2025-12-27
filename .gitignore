@@ -1,0 +1,6 @@
+.env
+.venv
+.idea
+backend/test.db
+backend/instance
+neo4j
